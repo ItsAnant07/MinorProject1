@@ -1,0 +1,67 @@
+/* Smooth scrolling */
+html{
+    scroll-behavior: smooth;
+}
+
+/* Page font */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero image */
+img{
+    width: 100%;
+    display: block;
+}
+
+/* Feature cards */
+.feature-card{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.feature-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Review cards */
+.review-card{
+    transition: 0.3s;
+}
+
+.review-card:hover{
+    transform: scale(1.04);
+}
+
+/* Buttons */
+button{
+    transition: 0.3s;
+}
+
+/* Footer links */
+footer a{
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover{
+    color: #22c55e;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+    h2{
+        font-size:2rem;
+    }
+
+    p{
+        font-size:15px;
+    }
+
+    nav button{
+        padding:8px 16px;
+    }
+
+}
